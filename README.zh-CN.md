@@ -9,7 +9,7 @@
 
 [English](README.md) · **简体中文**
 
-[![Skill 与 CLI](https://img.shields.io/badge/Interface-Codex_Skill_%2B_Python-2563eb)](SKILL.md)
+[![Skill 与 CLI](https://img.shields.io/badge/Interface-Codex_Skill_%2B_Python-2563eb)](skills/socialmedia-gpthalf/SKILL.md)
 [![许可证](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 [演示](#see-a-real-sample) · [快速开始](#quick-start) · [实现分工](#how-the-pieces-fit) · [证据边界](#evidence-not-accusation)
@@ -83,7 +83,7 @@ git clone https://github.com/yuzhang-zhong/socialmedia-gpthalf.git \
 
 | 层与入口 | 职责 |
 | --- | --- |
-| 宿主 Agent / Skill<br>[`SKILL.md`](SKILL.md) | 收集获得授权的公开上下文；先写读者分析，再看检测结果；解释发现 |
+| 宿主 Agent / Skill<br>[`SKILL.md`](skills/socialmedia-gpthalf/SKILL.md) | 收集获得授权的公开上下文；先写读者分析，再看检测结果；解释发现 |
 | 案例与读者分析校验<br>[`social_ai_check.py`](scripts/social_ai_check.py)、[`reception_schema.py`](scripts/reception_schema.py) | 检查 schema、来源范围、引文支持和人设结构 |
 | 本地文本分析<br>[`local_text_detector.py`](scripts/local_text_detector.py)、[`style_signals.py`](scripts/style_signals.py) | 用透明规则描述简体中文句子与文档模式 |
 | 来源与可选提供商<br>[`c2pa_verify.py`](scripts/c2pa_verify.py)、[`providers.py`](scripts/providers.py) | 检查可用 C2PA 证据，以及获得单独授权的外部图片分析 |

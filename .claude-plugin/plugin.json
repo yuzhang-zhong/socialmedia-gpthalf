@@ -1,8 +1,27 @@
 {
   "name": "socialmedia-gpthalf",
   "version": "1.0.0",
-  "description": "Evidence-aware AI-origin provenance (C2PA), Simplified-Chinese AI-style writing pattern analysis, and human-reception critique for public social media.",
-  "author": "yuzhang-zhong",
-  "license": "MIT",
-  "skills": ["../SKILL.md"]
+  "description": "Analyze viral social media posts by separating verifiable AI-origin metadata (C2PA), Simplified-Chinese AI writing clichés, and supportive/neutral/skeptical reader reactions without fake AI percentages.",
+  "author": {
+    "name": "yuzhang-zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "homepage": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+  "repository": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+  "keywords": [
+    "agent-skill",
+    "social-media",
+    "ai-detection",
+    "c2pa",
+    "metadata",
+    "provenance",
+    "chinese-nlp",
+    "xiaohongshu",
+    "weibo",
+    "audience-analysis"
+  ],
+  "skills": [
+    "./skills/socialmedia-gpthalf"
+  ],
+  "license": "MIT"
 }

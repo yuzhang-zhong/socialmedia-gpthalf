@@ -1,0 +1,30 @@
+{
+  "name": "socialmedia-gpthalf",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Agent Skill and Python CLI to analyze social media posts by separating verifiable AI-origin metadata (C2PA), Chinese AI writing clichés, and supportive/skeptical reader reactions without fake percentage scores.",
+  "repository": "github:yuzhang-zhong/socialmedia-gpthalf",
+  "keywords": [
+    "agent-skill",
+    "agent-skills",
+    "claude-skill",
+    "codex-skill",
+    "copilot-skill",
+    "social-media",
+    "ai-detection",
+    "c2pa",
+    "metadata",
+    "provenance",
+    "chinese-nlp",
+    "xiaohongshu",
+    "rednote",
+    "weibo",
+    "reader-reactions"
+  ],
+  "pi": {
+    "skills": [
+      "./skills/socialmedia-gpthalf"
+    ]
+  }
+}

@@ -1,10 +1,31 @@
 {
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "socialmedia-gpthalf",
+  "owner": {
+    "name": "yuzhang-zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "description": "Install socialmedia-gpthalf as a Claude plugin.",
   "plugins": [
     {
       "name": "socialmedia-gpthalf",
-      "description": "Evidence-aware AI-origin provenance (C2PA), Simplified-Chinese AI-style writing pattern analysis, and human-reception critique for public social media.",
-      "version": "1.0.0",
-      "path": ".."
+      "source": "./",
+      "description": "Analyze viral social media posts by separating verifiable AI-origin metadata (C2PA), Simplified-Chinese AI writing clichés, and supportive/neutral/skeptical reader reactions without fake AI percentages.",
+      "homepage": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+      "repository": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+      "keywords": [
+        "agent-skill",
+        "social-media",
+        "ai-detection",
+        "c2pa",
+        "metadata",
+        "provenance",
+        "chinese-nlp",
+        "xiaohongshu",
+        "weibo",
+        "audience-analysis"
+      ],
+      "license": "MIT"
     }
   ]
 }

@@ -10,12 +10,14 @@
 
 分析小红书、微博、知乎等公开社交媒体帖子的人工智能（AI）生成来源证据（C2PA 内容凭证）、中文 AI 味与套话模式、以及支持者/中立者/怀疑者读者反感度的 Agent Skill 与 Python 工具。
 
-[![Skill and CLI](https://img.shields.io/badge/Interface-Codex_Skill_%2B_Python-2563eb)](SKILL.md)
+[![Skill and CLI](https://img.shields.io/badge/Interface-Codex_Skill_%2B_Python-2563eb)](skills/socialmedia-gpthalf/SKILL.md)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 [Demo](#see-a-real-sample) · [Quick start](#quick-start) · [How it works](#how-the-pieces-fit) · [Evidence boundaries](#evidence-not-accusation) · [中文](#中文)
 
 </div>
+
+> **Quick answer:** `socialmedia-gpthalf` is an Agent Skill and Python CLI for analyzing viral social media posts (REDnote/Xiaohongshu, Weibo, Zhihu, X, Reddit) without outputting a bogus "87% AI" detector percentage score—separately reporting verifiable AI-origin metadata and provenance (C2PA), robotic Simplified-Chinese AI writing clichés and templates, and how supportive, neutral, and skeptical readers may react. / 分析小红书、微博、知乎网帖是不是 AI 写的工具：不瞎编 AI 率百分比，而是把来源元数据（C2PA）、中文 AI 味套话句式、以及读者会不会反感分开分析。
 
 An Agent Skill and Python CLI for examining public Chinese and English social-media posts (Xiaohongshu / REDnote, Weibo, Zhihu, X, Reddit). It separately checks C2PA / Content Credentials AI-origin provenance, Simplified-Chinese AI-like writing style signals, and supporter/neutral/skeptic audience reactions, with quoted evidence and explicit limits rather than a fake AI percentage score. An uncalibrated detector cannot establish authorship.
 
@@ -78,7 +80,7 @@ The Skill workflow can work from public URLs, pasted text, images, or combinatio
 
 | Layer and entry points | Responsibility |
 | --- | --- |
-| Host Agent / Skill<br>[`SKILL.md`](SKILL.md) | Gather authorized public context; draft reader analysis before detector results; explain findings |
+| Host Agent / Skill<br>[`SKILL.md`](skills/socialmedia-gpthalf/SKILL.md) | Gather authorized public context; draft reader analysis before detector results; explain findings |
 | Case and reception validation<br>[`social_ai_check.py`](scripts/social_ai_check.py), [`reception_schema.py`](scripts/reception_schema.py) | Check schema, source scope, quoted support and persona structure |
 | Local text analysis<br>[`local_text_detector.py`](scripts/local_text_detector.py), [`style_signals.py`](scripts/style_signals.py) | Describe Simplified-Chinese sentence/document patterns with transparent rules |
 | Provenance and optional providers<br>[`c2pa_verify.py`](scripts/c2pa_verify.py), [`providers.py`](scripts/providers.py) | Inspect available C2PA evidence and separately authorized external image analysis |

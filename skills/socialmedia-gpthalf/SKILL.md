@@ -1,6 +1,7 @@
 ---
 name: socialmedia-gpthalf
-description: "Analyze public social-media posts (Xiaohongshu/REDnote, Weibo, X/Twitter, Zhihu, Reddit), webpages, pasted text, and images for verifiable AI-origin provenance (C2PA / Content Credentials), explainable Simplified-Chinese AI-style writing signals, and supporter/neutral/skeptic human reader reception. Use when users ask whether a post was AI-written or AI-generated, want C2PA provenance checks, ask why copy sounds full of 'AI味' or templated phrasing, or want audience aversion/reaction diagnostics without conflating style with authorship. 适用场景：小红书/微博/知乎等社媒帖子AI生成来源核查、中文AI味套话模式拆解、C2PA凭证检验与读者反感度三视角分析。"
+description: "Analyze viral public social-media posts (Xiaohongshu/REDnote, Weibo, Zhihu, X, Reddit), webpages, text, and images by separating verifiable AI-origin metadata and provenance (C2PA / Content Credentials), robotic Simplified-Chinese AI writing clichés and templates, and how supportive, neutral, and skeptical readers will react—never outputting a fake AI percentage score. 分析小红书、微博、知乎等网帖是不是AI写的：不瞎编百分比分数，把来源元数据与C2PA凭证、中文AI味套话句式、以及支持/中立/怀疑读者会不会反感分开判断。"
+license: MIT
 ---
 
 # SocialMedia GPTHalf
