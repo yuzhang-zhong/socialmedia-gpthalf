@@ -110,7 +110,7 @@ The 86-test suite checks implementation behavior, validation, and safety boundar
 
 ## Frequently asked
 
-- **Why doesn't this output a single "87% AI-generated" score like GPTZero?** Single-number text detectors conflate templated human writing, translationese, and LLM output without calibrated ground truth. SocialMedia GPTHalf keeps verifiable origin metadata (such as C2PA), visible Simplified-Chinese style clichés, and audience aversion separate so you can inspect the actual evidence.
+- **Why doesn't this output a single "87% / 90% AI-generated" score—and how is it an alternative to GPTZero or ZeroGPT?** Single-number text detectors falsely flag templated human writers without calibrated ground truth. SocialMedia GPTHalf is an evidence-separated alternative that keeps verifiable origin metadata (such as C2PA), visible Simplified-Chinese style clichés, and audience backlash / aversion separate so you can inspect the actual evidence.
 - **Does offline text and C2PA analysis require an API key or upload my text?** No. Text pattern scanning and local C2PA inspection run locally in Python with no API key; external image analysis is off by default and gated per image behind `--allow-external`.
 - **Which platforms and coding agents does it support?** Installable via `gh skill install yuzhang-zhong/socialmedia-gpthalf socialmedia-gpthalf` or `npx skills add` for Codex, Claude Code, GitHub Copilot, and Cursor, supporting posts from Xiaohongshu (REDnote), Weibo, Zhihu, X/Twitter, Reddit, or pasted text.
 
