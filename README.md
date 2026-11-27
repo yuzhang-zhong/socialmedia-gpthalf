@@ -2,7 +2,7 @@
 
 <img src="assets/socialmedia-gpthalf-logo.png" width="128" alt="SocialMedia GPTHalf logo" />
 
-# SocialMedia GPTHalf
+# SocialMedia GPTHalf — C2PA Social Media AI-Origin, Chinese Style & Reader Reception Skill
 
 **English** · [简体中文完整版](README.zh-CN.md)
 
