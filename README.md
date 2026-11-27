@@ -8,7 +8,7 @@
 
 **Separate AI-origin evidence, writing patterns, and reader reactions.**
 
-来源证据、文本模式、读者感受，分开判断。
+分析小红书、微博、知乎等公开社交媒体帖子的人工智能（AI）生成来源证据（C2PA 内容凭证）、中文 AI 味与套话模式、以及支持者/中立者/怀疑者读者反感度的 Agent Skill 与 Python 工具。
 
 [![Skill and CLI](https://img.shields.io/badge/Interface-Codex_Skill_%2B_Python-2563eb)](SKILL.md)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
@@ -17,7 +17,7 @@
 
 </div>
 
-A Codex Skill and Python CLI for examining public social-media content. It reports provenance, visible writing patterns, and inferred audience reactions separately, with quoted evidence and explicit limits. An uncalibrated detector cannot establish authorship.
+An Agent Skill and Python CLI for examining public Chinese and English social-media posts (Xiaohongshu / REDnote, Weibo, Zhihu, X, Reddit). It separately checks C2PA / Content Credentials AI-origin provenance, Simplified-Chinese AI-like writing style signals, and supporter/neutral/skeptic audience reactions, with quoted evidence and explicit limits rather than a fake AI percentage score. An uncalibrated detector cannot establish authorship.
 
 ## See a real sample
 
