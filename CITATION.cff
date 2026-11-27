@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use or reference this project, please cite it using the metadata below."
+type: software
+title: "SocialMedia GPTHalf: Evidence-Aware AI-Origin Provenance, Chinese Style Signals, and Reader Reception Analyzer"
+authors:
+  - family-names: "Zhong"
+    given-names: "Yuzhang"
+repository-code: "https://github.com/yuzhang-zhong/socialmedia-gpthalf"
+url: "https://github.com/yuzhang-zhong/socialmedia-gpthalf"
+license: "MIT"
+abstract: "Installable Agent Skill and Python CLI for examining public social media posts (Xiaohongshu/REDnote, Weibo, Zhihu, X, Reddit) by keeping verifiable C2PA AI-origin metadata, transparent Simplified-Chinese AI-like writing style patterns, and supporter/neutral/skeptic human reader reactions strictly separate without fabricated percentage scores."
+keywords:
+  - "agent-skill"
+  - "ai-detection"
+  - "c2pa"
+  - "content-credentials"
+  - "metadata"
+  - "provenance"
+  - "chinese-nlp"
+  - "social-media-analysis"
+  - "xiaohongshu"
+  - "weibo"
+  - "reader-reception"
