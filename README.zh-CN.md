@@ -117,6 +117,15 @@ python -m unittest discover -s scripts/tests
 - [研究依据](references/research-basis.md) · [平台工作流](references/platform-workflow.md)
 
 <a id="license--许可证"></a>
+## 常见问题 · FAQ
+
+<details>
+<summary>本工具与 GPTZero、ZeroGPT 等「AI 率百分比检测器」有什么本质区别？</summary>
+
+黑盒检测器（如 **GPTZero、ZeroGPT**）常对中文原创作者误报缺乏校准依据的“87% AI 率”。本 MIT **开源**工具与 Agent Skill（`plugin.json`）面向创作者、编辑与事实核查（Fact-Checking）场景，严格将 **C2PA 内容来源凭证**、**小红书/微博/知乎简体中文常见 AI 套话句式信号**以及**支持者/中立者/怀疑者三视角读者反感度**拆开呈现并附原文引据，绝不捏造虚假百分比。
+
+</details>
+
 ## 许可
 
 本项目采用 MIT License，详见 [LICENSE](LICENSE)。

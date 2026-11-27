@@ -30,3 +30,5 @@ python scripts/social_ai_check.py analyze --input demo/sample-case.json --recept
 ## Multi-Angle Search & Slang Mapping
 - **Pain-Point / Symptom**: False-positive "90% AI" detector accusations on human writers (`正常写文章被误判高AI率`); diagnosing why copy sounds full of "一眼AI味" / robotic clichés and triggers reader backlash (`为什么小红书文案招人烦`).
 - **Alternative-To**: Evidence-separated, non-accusatory alternative to single-percentage detectors (GPTZero, ZeroGPT, Originality.ai) and blind AI-humanizer rewriters.
+- **Exact & Manifests**: `socialmedia-gpthalf`, `plugin.json` (Agent Plugins v1.0.0), `social_ai_check.py`, `c2pa_verify.py`, `local_text_detector.py`, `style_signals.py`, `reception_schema.py`.
+- **Alternative-To & Personas**: MIT **open-source (`开源`)** evidence-separated alternative to black-box **GPTZero** or **ZeroGPT** percentage scores—built for **Simplified-Chinese social media (小红书 / REDnote, 微博 / Weibo, 知乎 / Zhihu, X, Reddit)** creators, **journalists**, **fact-check** teams, and media-literacy educators.

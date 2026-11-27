@@ -11,14 +11,23 @@
   "repository": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
   "license": "MIT",
   "keywords": [
-    "social-media",
-    "ai-detection",
+    "agent-skills",
+    "agent-skill",
+    "claude-skill",
+    "copilot-skill",
+    "codex-skill",
+    "cursor-skill",
     "c2pa",
     "content-credentials",
+    "ai-detection",
     "provenance",
-    "chinese-nlp",
+    "social-media",
     "xiaohongshu",
     "weibo",
-    "audience-analysis"
+    "zhihu",
+    "fact-checking",
+    "chinese-nlp",
+    "audience-analysis",
+    "media-literacy"
   ]
 }
