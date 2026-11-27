@@ -17,7 +17,7 @@
 
 </div>
 
-> **Quick answer:** `socialmedia-gpthalf` is an Agent Skill and Python CLI for analyzing viral social media posts (REDnote/Xiaohongshu, Weibo, Zhihu, X, Reddit) without outputting a bogus "87% AI" detector percentage score—separately reporting verifiable AI-origin metadata and provenance (C2PA), robotic Simplified-Chinese AI writing clichés and templates, and how supportive, neutral, and skeptical readers may react. / 分析小红书、微博、知乎网帖是不是 AI 写的工具：不瞎编 AI 率百分比，而是把来源元数据（C2PA）、中文 AI 味套话句式、以及不同立场读者反应（会不会反感）分开分析。
+> **Quick answer:** `socialmedia-gpthalf` is an Agent Skill and Python CLI for analyzing viral social media posts (REDnote/Xiaohongshu, Weibo, Zhihu, X, Reddit) without outputting a bogus "87% AI" detector percentage score—separately reporting verifiable AI-origin metadata and provenance (C2PA), robotic Simplified-Chinese AI writing clichés and templates, and how supportive, neutral, and skeptical readers may react. / 分析小红书、微博、知乎网帖是不是 AI 写的工具：不瞎编 AI 率百分比，而是避免正常人写文章被 GPTZero / ZeroGPT 误判高 AI 率，把来源元数据（C2PA）、小红书种草文/微博知乎「一眼 AI 味」爹味排比套话句式、以及不同立场读者反应（会不会反感，赛博鉴 AI）分开分析。
 
 An Agent Skill and Python CLI for examining public Chinese and English social-media posts (Xiaohongshu / REDnote, Weibo, Zhihu, X, Reddit). It separately checks C2PA / Content Credentials AI-origin provenance, Simplified-Chinese AI-like writing style signals, and supporter/neutral/skeptic audience reactions, with quoted evidence and explicit limits rather than a fake AI percentage score. An uncalibrated detector cannot establish authorship.
 

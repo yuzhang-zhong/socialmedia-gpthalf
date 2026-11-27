@@ -16,6 +16,8 @@
 
 </div>
 
+> **一句话速览：** 拒绝像 GPTZero / ZeroGPT 那样把正常人写的排比句瞎判成「89% AI 率」！`socialmedia-gpthalf`（`gh skill install yuzhang-zhong/socialmedia-gpthalf socialmedia-gpthalf`）面向小红书种草文、微博热帖、知乎回答与英文社媒，将**可验证的 C2PA 内容来源凭证元数据**、**可解释的中文「一眼 AI 味」爹味排比/套话句式**与**支持者/中立者/怀疑者三视角读者反感反应**严格拆开报告（赛博鉴 AI 诊断利器，本地离线运行含 86 项单测）。
+
 用于分析公开社交内容的 Codex Skill 和 Python CLI。报告分别讨论来源、可见的写作模式和推测的读者反应，并附原文证据与限制。未经校准的检测器不能认定作者身份。
 
 <a id="see-a-real-sample"></a>
