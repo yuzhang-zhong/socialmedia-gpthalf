@@ -1,0 +1,10 @@
+{
+  "plugins": [
+    {
+      "name": "socialmedia-gpthalf",
+      "description": "Evidence-aware AI-origin provenance (C2PA), Simplified-Chinese AI-style writing pattern analysis, and human-reception critique for public social media.",
+      "version": "1.0.0",
+      "path": ".."
+    }
+  ]
+}

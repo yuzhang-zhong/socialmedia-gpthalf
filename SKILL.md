@@ -1,6 +1,6 @@
 ---
 name: socialmedia-gpthalf
-description: Analyze public social-media posts, webpages, pasted text, and attached images for AI-origin evidence, explainable Chinese AI-style writing patterns, and likely human reader reactions. Use when users ask whether social content was AI-written or AI-generated, request C2PA or Content Credentials verification, ask which phrases look machine-like or generic, ask why a post feels irritating, or want supporter, neutral-reader, and skeptic perspectives. Produce separate provenance, style-pattern, and Human Reception findings; never treat style or reader aversion as verified authorship evidence or claim that missing AI evidence proves human authorship.
+description: "Analyze public social-media posts (Xiaohongshu/REDnote, Weibo, X/Twitter, Zhihu, Reddit), webpages, pasted text, and images for verifiable AI-origin provenance (C2PA / Content Credentials), explainable Simplified-Chinese AI-style writing signals, and supporter/neutral/skeptic human reader reception. Use when users ask whether a post was AI-written or AI-generated, want C2PA provenance checks, ask why copy sounds full of 'AI味' or templated phrasing, or want audience aversion/reaction diagnostics without conflating style with authorship. 适用场景：小红书/微博/知乎等社媒帖子AI生成来源核查、中文AI味套话模式拆解、C2PA凭证检验与读者反感度三视角分析。"
 ---
 
 # SocialMedia GPTHalf

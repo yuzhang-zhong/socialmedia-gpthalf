@@ -1,0 +1,6 @@
+{
+  "name": "socialmedia-gpthalf",
+  "version": "1.0.0",
+  "description": "Evidence-aware AI-origin provenance (C2PA), Simplified-Chinese AI-style writing pattern analysis, and human-reception critique for public social media.",
+  "skills": ["../SKILL.md"]
+}
