@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "socialmedia-gpthalf",
+  "description": "Analyze public social media posts by separating verifiable C2PA origin metadata, Simplified-Chinese AI writing clichés, and 3-stance reader reactions without fake percentage scores.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Yuzhang Zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "homepage": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+  "repository": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "ai-detection",
+    "c2pa",
+    "content-credentials",
+    "provenance",
+    "chinese-nlp",
+    "xiaohongshu",
+    "weibo",
+    "audience-analysis"
+  ]
+}
