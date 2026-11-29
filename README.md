@@ -139,3 +139,14 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 本项目采用 MIT 许可证，详情见 [LICENSE](LICENSE)。
 
 <p align="center"><sub>Logo created for SocialMedia GPTHalf with OpenAI ImageGen.</sub></p>
+
+## Related Projects
+
+Part of the open-source Agent Skills & research ecosystem by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — Evidence-informed interpersonal relationship & communication guide + Agent Skill.
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — Spoiler-free SRT/VTT timestamp-synced AI movie watch-along Agent Skill.
+- [API-Guard](https://github.com/yuzhang-zhong/API-Guard) — Zero-dependency OS keychain API key vault CLI & Agent Skill.
+- [TraceFork](https://github.com/yuzhang-zhong/TraceFork) — EMNLP 2026 interactive branching-tree inspector for GUI & web agent trajectories.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.

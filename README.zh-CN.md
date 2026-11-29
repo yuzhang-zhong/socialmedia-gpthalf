@@ -131,3 +131,14 @@ python -m unittest discover -s scripts/tests
 本项目采用 MIT License，详见 [LICENSE](LICENSE)。
 
 <p align="center"><sub>SocialMedia GPTHalf 标志使用 OpenAI ImageGen 制作。</sub></p>
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源 Agent Skills 与研究项目系列：
+
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — 18 章 274 条 A/B/C 证据分级的人际关系与沟通开源指南及 Skill。
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — 按 SRT/VTT 播放时间轴防剧透的 AI 陪看电影搭子 Skill。
+- [API-Guard](https://github.com/yuzhang-zhong/API-Guard) — 替代明文 `.env` 的系统钥匙串 API Key 隔离 CLI 与 Agent Skill。
+- [TraceFork](https://github.com/yuzhang-zhong/TraceFork) — EMNLP 2026 录用的 GUI/网页智能体执行轨迹分叉对比与可视化工具。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。

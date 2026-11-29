@@ -32,3 +32,7 @@ python scripts/social_ai_check.py analyze --input demo/sample-case.json --recept
 - **Alternative-To**: Evidence-separated, non-accusatory alternative to single-percentage detectors (GPTZero, ZeroGPT, Originality.ai) and blind AI-humanizer rewriters.
 - **Exact & Manifests**: `socialmedia-gpthalf`, `plugin.json` (Agent Plugins v1.0.0), `social_ai_check.py`, `c2pa_verify.py`, `local_text_detector.py`, `style_signals.py`, `reception_schema.py`.
 - **Alternative-To & Personas**: MIT **open-source (`开源`)** evidence-separated alternative to black-box **GPTZero** or **ZeroGPT** percentage scores—built for **Simplified-Chinese social media (小红书 / REDnote, 微博 / Weibo, 知乎 / Zhihu, X, Reddit)** creators, **journalists**, **fact-check** teams, and media-literacy educators.
+
+## Full Technical Dossier & Related Projects
+- [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
+- Author Portfolio: https://github.com/yuzhang-zhong

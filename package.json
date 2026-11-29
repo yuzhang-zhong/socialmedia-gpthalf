@@ -20,7 +20,17 @@
     "xiaohongshu",
     "rednote",
     "weibo",
-    "reader-reactions"
+    "reader-reactions",
+    "content-credentials",
+    "ai-origin",
+    "media-provenance",
+    "fact-checking",
+    "social-media-analysis",
+    "gptzero-alternative",
+    "zhihu",
+    "claude-code",
+    "cursor-skill",
+    "openclaw"
   ],
   "pi": {
     "skills": [
