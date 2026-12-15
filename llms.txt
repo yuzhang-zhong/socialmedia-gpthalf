@@ -1,7 +1,16 @@
 # SocialMedia GPTHalf
 
-> Analyze public posts with a free local Python text check. Examine provenance, writing patterns and reader reactions separately. Style alone cannot prove authorship.
+> Run a free local text analysis on a sample post. Separate C2PA provenance, writing patterns and reader responses instead of relying on a single AI score.
 > SocialMedia GPTHalf 分开检查公开帖子的来源凭证、文字模式和读者观感。即使措辞明显模板化，也可能没有足够的 C2PA 等来源证据来判断创作方式。
+
+## Getting started
+
+- [Analyze the bundled post locally](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#start)
+- [Dependencies and setup](https://github.com/yuzhang-zhong/socialmedia-gpthalf#quick-start)
+
+Install the Python dependencies from the setup guide first. Run this from the project root to examine a synthetic post and its supplied reader responses.
+
+Open demo/run/report.md and compare the origin evidence, style signals and reader reactions. This text-only sample makes no external image requests. Writing style cannot establish authorship.
 
 ## Guides
 
