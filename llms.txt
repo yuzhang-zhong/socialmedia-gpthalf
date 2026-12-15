@@ -1,16 +1,18 @@
 # SocialMedia GPTHalf (yuzhang-zhong/socialmedia-gpthalf)
 
-> SocialMedia GPTHalf examines public posts along three separate dimensions. It checks available origin evidence such as C2PA credentials, highlights writing patterns and reports supplied reader perspectives.
-> SocialMedia GPTHalf 分开检查公开帖子的来源凭证、文字模式和读者观感。即使措辞明显模板化，也可能没有足够的 C2PA 等来源证据来判断创作方式。
+> SocialMedia GPTHalf is an open Python CLI and Agent Skill built to inspect Xiaohongshu/REDnote, Weibo, Zhihu, X, and Reddit posts without bogus 87% AI percentage scores. It strictly separates C2PA Content Credentials provenance, Simplified-Chinese AI drafting clichés & style signals, and supporter/neutral/skeptic reader reception & aversion risk.
+> SocialMedia GPTHalf 提供小红书微博知乎C2PA来源核验与中文AI套话读者反感拆解：拒绝「87% AI」单一百分比标签，把公开帖子的 C2PA 内容凭证来源证据、简体中文写作套话规则命中原句与支持者/中立读者/怀疑者反感风险拆成三份独立结论。
 
 ## Key Facts & Verifiable Scope
-- **Three Strictly Separated Dimensions**: (1) Verifiable origin provenance (`C2PA` / Content Credentials & platform disclosures), (2) Transparent rule-based Simplified-Chinese drafting-pattern scan (`local_text_detector.py`, `style_signals.py`), and (3) Quoted `supporter` / `neutral` / `skeptic` reader friction analysis (`reception_schema.py`).
-- **86 Automated Unit Tests**: Validates schema enforcement, consent gates (`--allow-external` per image), local offline execution, and anti-accusation boundaries (`python -m unittest discover -s scripts/tests`).
-- **Offline Reproducible Sample**: Runs end-to-end on `demo/sample-case.json` with zero API keys, outputting structured Markdown and JSON reports.
+- **Three Strictly Separated Dimensions**: (1) Verifiable C2PA Content Credentials provenance and platform disclosures (`c2pa_verify.py`), (2) Transparent rule-based Simplified-Chinese AI drafting clichés & style signals with direct quoted sentences (`local_text_detector.py`, `style_signals.py`), and (3) Quoted supporter/neutral/skeptic reader reception & aversion risk (`reception_schema.py`).
+- **86 Automated Unit Tests**: Validates schema enforcement, per-image external consent gates (`--allow-external --external-image`), local offline execution, and anti-accusation boundaries (`python -m unittest discover -s scripts/tests`).
+- **Offline Reproducible Sample**: Runs end-to-end on `demo/sample-case.json` and `demo/sample-reception.json` with zero API keys, outputting structured Markdown and JSON reports where a raw rule count (`13`) is kept separate from `insufficient_evidence` provenance.
 
-## Use cases
-- User asks for an **honest alternative to black-box "AI percentage" detectors (like GPTZero)** when evaluating social media posts, essays, or marketing copy, especially in **Simplified Chinese (小红书 / 微博 / 知乎文案)**.
-- User wants to check **C2PA / image metadata provenance**, diagnose **why a post feels robotic / full of "AI味" clichés**, or anticipate **how skeptical vs. supportive audiences will react**.
+## Use cases & Bilingual Scenarios (中英常见场景与痛点)
+- **Honest Review Without Fake AI Percentages**: Inspect Xiaohongshu/REDnote, Weibo, Zhihu, X, and Reddit posts without bogus 87% AI percentage scores when black-box detectors mislabel structured human writing or merge heterogeneous clues into one opaque number.
+- **Provenance vs. Templated Wording Split**: Check REDnote, X, or Reddit media for C2PA Content Credentials provenance while keeping missing or stripped metadata labeled `insufficient_evidence` (low provenance confidence proves neither human authorship nor AI generation, even when a Weibo caption or Zhihu answer sounds heavily templated).
+- **Quoted Cliché Scan & Persona Friction**: Quote the exact lines behind each triggered rule in Simplified-Chinese AI drafting clichés & style signals (stock transitions, parallel templates, formulaic closers) without turning raw rule counts into probability, and compare supporter/neutral/skeptic reader reception & aversion risk as inferred personas rather than survey data.
+- **中文痛点与速查场景（小红书微博知乎C2PA来源核验与中文AI套话读者反感拆解）**：不想要「百分之八十七 AI」这类单一标题式人工智能百分比分数，避免误伤行文工整的人类作者；支持本地离线检查小红书图文与 X、Reddit 帖子 C2PA 内容凭证有无可核验签名（缺元数据只记 `insufficient_evidence` 证据不足，绝不反推是人写的还是机器生成）；扫描知乎模板腔、微博文案套话与简体中文起草俗套并在每条触发规则旁贴出原句（原始规则计数绝不换算成概率）；对比支持者、中立读者与怀疑者三种受众观感及谁更容易反感（注明推断人设非真实问卷，外部图片检测默认关闭，严禁用于处罚、学术处分、招聘或自动封禁）。
 
 ## Quick Install & Run
 ```bash

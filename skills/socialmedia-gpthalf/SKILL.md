@@ -1,6 +1,6 @@
 ---
 name: socialmedia-gpthalf
-description: "Analyze viral public social-media posts (Xiaohongshu/REDnote, Weibo, Zhihu, X, Reddit), webpages, text, and images by separating verifiable AI-origin metadata and provenance (C2PA / Content Credentials), robotic Simplified-Chinese AI writing clichés and templates, and how supportive, neutral, and skeptical readers will react—never outputting a fake AI percentage score. 分析小红书、微博、知乎等网帖是不是AI写的：不瞎编百分比分数，把来源元数据与C2PA凭证、中文AI味套话句式、以及支持/中立/怀疑读者会不会反感分开判断。"
+description: "Public social-post review Skill and offline Python CLI to inspect Xiaohongshu/REDnote, Weibo, Zhihu, X, and Reddit posts without bogus 87% AI percentage scores. Strictly separates three dimensions: (1) C2PA Content Credentials provenance (missing metadata stays insufficient_evidence, never human proof), (2) Simplified-Chinese AI drafting clichés & style signals with quoted trigger lines and uncalibrated rule counts, and (3) supporter/neutral/skeptic reader reception & aversion risk. 小红书微博知乎C2PA来源核验与中文AI套话读者反感拆解：拒绝单一87%AI率百分比标签，本地拆开内容凭证出处证据、知乎模板腔与微博中文AI味套话原句引用、支持/中立/怀疑读者反感风险，不打分不误伤。"
 license: MIT
 ---
 
