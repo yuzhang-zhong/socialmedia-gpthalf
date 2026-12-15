@@ -23,7 +23,7 @@ SocialMedia GPTHalf is an open Python CLI and Agent skill built to evaluate soci
 2. **Chinese AI style & style signals**: Does the wording rely on familiar drafting templates or Simplified-Chinese phrasing patterns?
 3. **Reader reception**: How might supportive, neutral, and skeptical readers react to the post?
 
-Each section stays backed by direct quotes and explicit limits so you can inspect C2PA provenance, style signals, and reader reception yourself across Xiaohongshu (REDnote), Weibo, Zhihu, X, and Reddit.
+Each section stays backed by direct quotes and explicit limits so you can inspect C2PA provenance, Chinese style signals, and reader reception yourself across Xiaohongshu (REDnote), Weibo, Zhihu, X, and Reddit.
 
 [Can a post sound AI-written while its origin remains unknown?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/)
 
@@ -99,7 +99,7 @@ When your host agent has fetch or vision tools, the Skill works with public URLs
 <details>
 <summary>Architecture, tests, and reference docs</summary>
 
-The host agent ([`SKILL.md`](skills/socialmedia-gpthalf/SKILL.md)) gathers authorized public context and drafts reader reactions before looking at detector output. Under `scripts/`, `social_ai_check.py` and `reception_schema.py` validate inputs and persona fields, `local_text_detector.py` and `style_signals.py` run transparent Simplified-Chinese rules, `c2pa_verify.py` and `providers.py` handle C2PA inspection and separately authorized external image checks, and `evidence.py` keeps the three report sections separated.
+The host agent ([`SKILL.md`](skills/socialmedia-gpthalf/SKILL.md)) gathers authorized public context and drafts reader reactions before looking at detector output. Under `scripts/`, the Python CLI entrypoint `social_ai_check.py` and `reception_schema.py` validate inputs and persona fields, `local_text_detector.py` and `style_signals.py` evaluate transparent Simplified-Chinese phrasing and Chinese style signals, `c2pa_verify.py` and `providers.py` inspect C2PA Content Credentials and separately authorized external image checks, and `evidence.py` keeps the three report sections separated.
 
 The OpenAI Build Week demo ran on Codex with GPT-5.6 for reasoning; that applies to the demo workflow only, and the offline CLI has no hardcoded model dependency. Dependencies are listed in [`scripts/requirements.txt`](scripts/requirements.txt).
 
@@ -131,9 +131,11 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 许多检测工具拿到一篇 **小红书**、**微博** 或 **知乎** 公开帖子就直接给出「87% AI」之类的单一数字，容易把不同性质的线索混为一谈。`SocialMedia GPTHalf` 提供开源 Python CLI 与 Agent Skill，坚持 **不瞎编AI率**，帮助你 **避免误伤** 行文工整的人类创作者，把 **帖子AI痕迹与受众反应** 拆成三个独立维度：
 
-- **来源证据（C2PA 内容凭证）**：核查图片与媒体是否附带可验证的 **C2PA** Content Credentials 元数据；缺失凭证只记为 `insufficient_evidence`，绝不反推为人工或 AI 创作。
+- **来源证据（C2PA 内容凭证）**：核查图片与媒体是否附带可验证的 **C2PA** 元数据；缺失凭证只记为 `insufficient_evidence`，绝不反推为人工或 AI 创作。
 - **写作模式（中文AI套话规则扫描）**：通过透明的本地规则标出排比模板、总结腔等 **中文AI套话** 信号，输出规则命中计数而非伪造校准概率。
 - **受众视角（读者反感风险评估）**：附带原文引据对比支持者、中立者与怀疑者三类视角的观感与 **读者反感** 风险，不把读者情绪当成来源铁证。
+
+In English: run the standalone Python CLI (`scripts/social_ai_check.py`) to inspect C2PA Content Credentials, transparent Chinese style signals, and multi-perspective reader reception without fake AI-percentage scores.
 
 ```bash
 gh skill install yuzhang-zhong/socialmedia-gpthalf socialmedia-gpthalf
