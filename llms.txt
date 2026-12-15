@@ -18,11 +18,11 @@ Missing credentials leave an open question. Preserve that uncertainty when shari
 
 ## One post, three separate findings
 
-- [What makes a Xiaohongshu draft sound formulaic?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#style)
-- [Does a missing C2PA credential mean a post was AI-generated?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#credentials)
-- [Why is 13 not a percentage?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#score)
-- [Which files reproduce the local CLI report?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#offline)
-- [How can I compare reactions to a Zhihu post?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#readers)
+- [Which lines make a draft sound formulaic?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#style)
+- [Does missing C2PA metadata mean a post was generated?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#credentials)
+- [Can a detector identify who wrote a post?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#score)
+- [How do I reproduce the Chinese copy review locally?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#offline)
+- [Can I compare reader reactions without running a survey?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#readers)
 
 ## Interactive example
 
