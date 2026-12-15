@@ -32,7 +32,7 @@ Each section stays backed by direct quotes and explicit limits so you can inspec
 <a id="see-a-real-sample"></a>
 ## See a sample
 
-[![Existing Build Week slide showing the synthetic sample: strong writing-pattern signals, insufficient origin evidence, and different reader reactions](demo/devpost/slides/slide-03.png)](demo/devpost/SocialMedia-GPTHalf-Demo.mp4)
+[<img src="demo/devpost/slides/slide-03.png" width="568" alt="Existing Build Week slide showing the synthetic sample: strong writing-pattern signals, insufficient origin evidence, and different reader reactions" />](demo/devpost/SocialMedia-GPTHalf-Demo.mp4)
 
 [Watch the narrated demo](demo/devpost/SocialMedia-GPTHalf-Demo.mp4) · [Read the synthetic input](demo/sample-case.json) · [Inspect the supplied reception analysis](demo/sample-reception.json)
 

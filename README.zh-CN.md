@@ -34,7 +34,7 @@ SocialMedia GPTHalf 把判断拆成三个彼此独立的问题：
 <a id="先看示例再看结论"></a>
 ## 先看一个示例
 
-[![现有 Build Week 演示页：合成样本的写作模式较强，来源证据不足，不同读者反应也不同](demo/devpost/slides/slide-03.png)](demo/devpost/SocialMedia-GPTHalf-Demo.mp4)
+[<img src="demo/devpost/slides/slide-03.png" width="568" alt="现有 Build Week 演示页：合成样本的写作模式较强，来源证据不足，不同读者反应也不同" />](demo/devpost/SocialMedia-GPTHalf-Demo.mp4)
 
 [观看配音演示](demo/devpost/SocialMedia-GPTHalf-Demo.mp4) · [查看合成输入](demo/sample-case.json) · [查看预先提供的读者分析](demo/sample-reception.json)
 
