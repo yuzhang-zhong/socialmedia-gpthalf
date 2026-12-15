@@ -1,6 +1,6 @@
 # SocialMedia GPTHalf
 
-> SocialMedia GPTHalf examines public posts along three separate dimensions. It checks available origin evidence such as C2PA credentials, highlights writing patterns and reports supplied reader perspectives.
+> Analyze public posts with a free local Python text check. Examine provenance, writing patterns and reader reactions separately. Style alone cannot prove authorship.
 > SocialMedia GPTHalf 分开检查公开帖子的来源凭证、文字模式和读者观感。即使措辞明显模板化，也可能没有足够的 C2PA 等来源证据来判断创作方式。
 
 ## Guides
