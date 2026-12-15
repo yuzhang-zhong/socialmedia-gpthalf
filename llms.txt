@@ -23,3 +23,8 @@ Missing credentials leave an open question. Preserve that uncertainty when shari
 - [Why is 13 not a percentage?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#score)
 - [Which files reproduce the local CLI report?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#offline)
 - [How can I compare reactions to a Zhihu post?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#readers)
+
+## Interactive example
+
+- [Can a score tell you who wrote it?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#exhibit) Follow one synthetic sample through the recorded walkthrough. Compare writing cues, evidence of origin and possible reader reactions before drawing a conclusion.
+- [Source for the example](https://github.com/yuzhang-zhong/socialmedia-gpthalf/blob/dcaf3f734a6fa4d8af2b825a0ea3f2ea34c34cad/demo/devpost/SocialMedia-GPTHalf-Demo.mp4)
