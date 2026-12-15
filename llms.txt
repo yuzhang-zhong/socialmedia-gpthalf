@@ -19,7 +19,7 @@ Missing credentials leave an open question. Preserve that uncertainty when shari
 ## One post, three separate findings
 
 - [What makes a Xiaohongshu draft sound formulaic?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#style)
-- [Does missing C2PA metadata imply AI authorship?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#credentials)
+- [Does a missing C2PA credential mean a post was AI-generated?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#credentials)
 - [Why is 13 not a percentage?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#score)
 - [Which files reproduce the local CLI report?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#offline)
 - [How can I compare reactions to a Zhihu post?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#readers)
