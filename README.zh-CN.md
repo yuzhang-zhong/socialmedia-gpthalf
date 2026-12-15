@@ -26,6 +26,8 @@ SocialMedia GPTHalf 把判断拆成三个彼此独立的问题：
 
 每一栏都附带原文引据和明确的使用限制，适用于小红书、微博、知乎、X 和 Reddit 等公开社交帖子，让阅读者自己审视证据，而不替任何人给作者定性。
 
+[一篇帖子很有「AI 味」，能判断是谁写的吗？](https://yuzhang-zhong.github.io/socialmedia-gpthalf/zh/)
+
 <a id="see-a-real-sample"></a>
 <a id="先看示例再看结论"></a>
 ## 先看一个示例

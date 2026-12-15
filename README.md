@@ -25,6 +25,8 @@ SocialMedia GPTHalf splits the review into three separate questions instead:
 
 Each section stays backed by direct quotes and explicit limits so you can inspect the reasoning yourself across Xiaohongshu (REDnote), Weibo, Zhihu, X, and Reddit.
 
+[Can a post sound AI-written while its origin remains unknown?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/)
+
 <a id="see-a-real-sample"></a>
 ## See a sample
 
