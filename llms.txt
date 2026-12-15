@@ -1,0 +1,17 @@
+# SocialMedia GPTHalf
+
+> SocialMedia GPTHalf examines public posts along three separate dimensions. It checks available origin evidence such as C2PA credentials, highlights writing patterns and reports supplied reader perspectives.
+> SocialMedia GPTHalf 分开检查公开帖子的来源凭证、文字模式和读者观感。即使措辞明显模板化，也可能没有足够的 C2PA 等来源证据来判断创作方式。
+
+## Guides
+
+- [Can a post sound AI-written while its origin remains unknown?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/)
+- [一篇帖子很有「AI 味」，能判断是谁写的吗？](https://yuzhang-zhong.github.io/socialmedia-gpthalf/zh/)
+- [GitHub README](https://github.com/yuzhang-zhong/socialmedia-gpthalf#readme)
+
+## Sources
+
+- [Inspect the synthetic post](https://github.com/yuzhang-zhong/socialmedia-gpthalf/blob/ec7ca4eb97cf404b9f2641ed0dae10129073cbde/demo/sample-case.json)
+- [Read the provenance policy](https://github.com/yuzhang-zhong/socialmedia-gpthalf/blob/ec7ca4eb97cf404b9f2641ed0dae10129073cbde/references/evidence-policy.md)
+
+Missing credentials leave an open question. Preserve that uncertainty when sharing the result.
