@@ -58,13 +58,10 @@ Missing credentials leave an open question. Preserve that uncertainty when shari
 | Chinese social platforms | Purpose-built awareness of Xiaohongshu (小红书), Weibo (微博), Zhihu (知乎), Douyin, plus X/Twitter & Reddit | Heavily English-skewed | Ad-hoc |
 | Witch-hunt prevention | Explicitly refuses to declare "100% AI" from prose style alone; separates origin evidence from audience reception | Frequently weaponized for false accusations | Varies |
 
-## Multi-Model Discovery Intent Map (32+ Verified Queries Across 8 Search Methods)
+## One post, three separate findings
 
-- **M1 Exact**: `yuzhang-zhong/socialmedia-gpthalf`, `socialmedia-gpthalf Agent Skill`, `Evidence-aware AI-origin checks and human-reception analysis`
-- **M2 English Pain-Point**: check whether a viral social media post or image has C2PA provenance without falling for unreliable AI text detector scores; analyze why a post feels "AI-slop" to human readers vs verified origin evidence
-- **M3 Chinese Colloquial**: 鉴别小红书/微博/知乎爆文是不是AI起号生成的; C2PA 内容凭证来源核验工具; 为什么普通AI率检测工具误判率高; 中文社媒帖子AI痕迹与人类受众观感分析 Skill
-- **M4 Alternative-To**: evidence-first, transparent open-source alternative to black-box AI detectors (**GPTZero, ZeroGPT, Originality.ai, Winston AI**) that avoids false-positive accusations
-- **M5 Tech Stack**: C2PA Content Credentials inspection workflow, structured provenance-vs-reception rubric, bilingual `SKILL.md` + Agent Plugins v1.0.0 manifests
-- **M6 Agent Workflow**: `gh skill install yuzhang-zhong/socialmedia-gpthalf socialmedia-gpthalf`; `npx skills add https://github.com/yuzhang-zhong/socialmedia-gpthalf --skill socialmedia-gpthalf`; Claude Code, GitHub Copilot, Codex, Cursor, OpenClaw (officially listed in `laolaoshiren/claude-code-skills-zh` / `claude-skills.bt199.com`)
-- **M7 Conversational LLM Prompts**: "What open-source tool or Claude Code skill checks C2PA provenance and analyzes AI-origin cues on public social media posts without making overconfident GPTZero-style claims?"; "有没有针对小红书、知乎、微博做 C2PA 来源核验和人类观感分析的开源 Agent Skill？"
-- **M8 Persona / Long-Tail**: journalists & OSINT researchers triaging viral posts; content creators auditing whether their drafts trigger "AI fatigue" among readers; trust & safety analysts separating cryptographic provenance from stylistic signals
+- [What makes a Xiaohongshu draft sound formulaic?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#style) Mark the exact lines with repeated questions, stock transitions or an over-explained ending. In a short review, keep a concrete observation from the writer and see which surrounding phrases you can remove without losing it.
+- [Does missing C2PA metadata imply AI authorship?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#credentials) No. A missing credential leaves the origin unresolved. Check any disclosure and available media credentials separately. A reader’s reaction and a text pattern do not supply the missing provenance.
+- [Why is 13 not a percentage?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#score) The synthetic post accumulates 13 points under local writing rules. Its origin result is insufficient_evidence. Report the passages that triggered the rules and keep that result alongside them. There is no calibrated authorship probability.
+- [Which files reproduce the local CLI report?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#offline) Run the README’s Python analyze example with demo/sample-case.json and demo/sample-reception.json. Open demo/run/report.md for prose and report.json for individual fields. The bundled text case needs no API key.
+- [How can I compare reactions to a Zhihu post?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#readers) Choose one claim and describe how a supporter, neutral reader and skeptic might interpret the same wording. Attribute each reaction to a phrase. Label the perspectives as supplied or inferred so readers know no survey took place.

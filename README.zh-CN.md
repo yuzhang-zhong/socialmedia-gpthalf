@@ -28,6 +28,8 @@ SocialMedia GPTHalf 把判断拆成三个彼此独立的问题：
 
 [一篇帖子很有「AI 味」，能判断是谁写的吗？](https://yuzhang-zhong.github.io/socialmedia-gpthalf/zh/)
 
+[为什么 13 分不能写成 13%？](https://yuzhang-zhong.github.io/socialmedia-gpthalf/zh/#score) 合成样本的本地文风规则合计 13 分，来源结论仍是 insufficient_evidence。应列出触发规则的原句，同时保留来源结论。这里没有校准过的作者概率。
+
 <a id="see-a-real-sample"></a>
 <a id="先看示例再看结论"></a>
 ## 先看一个示例

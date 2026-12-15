@@ -27,6 +27,8 @@ Each section stays backed by direct quotes and explicit limits so you can inspec
 
 [Can a post sound AI-written while its origin remains unknown?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/)
 
+[Why is 13 not a percentage?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#score) The synthetic post accumulates 13 points under local writing rules. Its origin result is insufficient_evidence. Report the passages that triggered the rules and keep that result alongside them. There is no calibrated authorship probability.
+
 <a id="see-a-real-sample"></a>
 ## See a sample
 
