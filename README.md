@@ -125,9 +125,9 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 <p align="center"><sub>Logo created for SocialMedia GPTHalf with OpenAI ImageGen.</sub></p>
 
 <details>
-<summary>中文速览与常见场景 · Public post provenance, style signals & reader reception Q&A</summary>
+<summary>C2PA post check without percentages · C2PA 小红书、微博、知乎与 AI套话核查</summary>
 
-### 拆解帖子AI痕迹与受众反应：C2PA 来源凭证、中文AI套话与读者反感
+### C2PA 小红书、微博、知乎公开帖拆分：内容凭证核查、中文 AI套话与读者反感
 
 许多检测工具拿到一篇小红书、微博、知乎、X 或 Reddit 公开帖，就直接给出「87% AI」之类的单一数字，容易把不同性质的线索混为一谈。`SocialMedia GPTHalf` 提供开源 Python CLI 与 Agent Skill，坚持不瞎编AI率、不打分、不给百分比，帮助你避免误伤行文工整的人类创作者，把帖子AI痕迹与受众反应拆分为三个独立维度：
 
@@ -135,8 +135,10 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 - **写作模式（中文AI套话规则扫描）**：通过透明的本地文本检查标出排比模板、总结腔等中文AI套话与简体中文起草俗套信号，输出原始规则计数而非伪造校准概率。
 - **受众视角（读者反感风险评估）**：附带原文引据对比支持者、中立读者与怀疑者三种反应的观感与读者反感风险，不把读者情绪当成来源铁证。
 
-### 常见场景与问答（中文 Q&A）
+### C2PA 小红书与微博、知乎 AI套话常见问答（中文 Q&A）
 
+- **怎么对 C2PA 小红书、微博、知乎公开帖做内容凭证核查与 AI套话拆分，不要百分比？**
+  针对 C2PA 小红书、微博、知乎公开帖拆分与本地文本检查，系统核验小红书图内容凭证有无签名或缺失，扫描知乎模板腔、模板句与简体中文俗套 AI套话（每条触发都引用原句标明），并对比支持、中立、怀疑三种反应（怀疑读者反感风险更高）；缺元数据不能证明人写的，规则计数不打分、不要百分比，绝不要合成一个总分。
 - **为什么拒绝单一标题式分数，不给百分之八十七这种人工智能百分比标签？**
   当其他检测器给这篇知乎打了很高的人工智能比例，或者我不想要百分之八十七这种标签时，本工具对公开微博与社媒审查明确拒绝单一标题式分数，不要把异质线索合成一个总分（别给我一个百分比）。面对这条小红书、微博或知乎内容，系统支持分开看内容凭证、写作套话和读者反应，在本地把凭证、文风和观感拆开（把出处、文风与读者观感拆开），把出处证据、文风痕迹与接收反应分三次独立读出而不要合并，怎样更诚实地分开报出处、文风和反应一目了然。
 - **微博文案很像模板、套话很多，可找不到来源元数据，或者来源证据不足说明是人写的吗？**
@@ -146,10 +148,12 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 - **知乎回答如何分成三段？支持、中立和怀疑的人看同一条帖子谁更容易反感？**
   检查知乎回答时，报告将写作信号、出处与读者反应分成三段。在受众一栏中，支持、中立和怀疑的人看这条X帖或 Reddit 帖时，会依据具体段落分析谁更容易反感以及判断依据是什么（通常怀疑读者的反感风险更高）。报告同时声明：读者反应只是推断的人设，不是真实问卷调查；外部图片检查默认关闭，且报告绝不可用于处罚、招聘或封禁。
 
-### Common scenarios & Q&A (English)
+### Inspect Xiaohongshu post C2PA credentials without AI percentage (English Q&A)
 
+- **How do I inspect Xiaohongshu post C2PA credentials without AI percentage scores across REDnote, Weibo, and Zhihu?**
+  Use `SocialMedia GPTHalf` to **inspect Xiaohongshu post C2PA credentials without AI percentage** labels (`inspect a Xiaohongshu post for C2PA credentials without an AI percentage`) on Xiaohongshu (REDnote), Weibo, Zhihu, X, and Reddit. Each offline public post review refuses a single headline score and keeps an explicit origin evidence split across three evidence types: C2PA credentials on a REDnote image or Reddit provenance gap (where low confidence is not human proof), Zhihu template phrases and Weibo cliche scan quotes behind each triggered style signal in templated captions, and inferred supporter, neutral, and skeptical readers' aversion risk.
 - **How do I run a public post check without percentages or an eighty-seven percent AI label?**
-  When another detector gave a Zhihu post or answer a huge AI percent score such as an eighty-seven percent ("87% AI") label, `SocialMedia GPTHalf` (`scripts/social_ai_check.py`) refuses a single headline score or uncalibrated percentages. Instead, you can run a local check to split three distinct evidence types into three separate readouts so you never merge them: C2PA Content Credentials (origin metadata), Simplified-Chinese drafting patterns, and simulated reader reactions.
+  When another detector gave a Zhihu post or answer a huge AI percent score such as an eighty-seven percent ("87% AI") label, `SocialMedia GPTHalf` (`scripts/social_ai_check.py`) refuses a single headline score or uncalibrated percentages. Instead, you can inspect Xiaohongshu post C2PA credentials without AI percentage numbers and run a local check to split three distinct evidence types into three separate readouts so you never merge them: C2PA Content Credentials (origin metadata), Simplified-Chinese drafting patterns, and simulated reader reactions.
 - **What if a Weibo caption looks templated while origin metadata is still missing?**
   When you compare a Weibo caption versus origin metadata, or check X post Content Credentials versus Simplified-Chinese drafting and show clear limits, a caption that looks or sounds templated and uses a lot of stock Chinese transitions and phrases still cannot substitute for missing Content Credentials. Keep those two findings separate: report the low-confidence origin result right beside strong style signals. Likewise, when a Reddit post has a provenance gap (`insufficient_evidence`), missing metadata or insufficient origin evidence does not mean or prove a human wrote the caption or post, and it cannot prove a model wrote it either.
 - **Can I quote the exact lines behind each style signal on a Weibo cliche scan or Zhihu answer?**
