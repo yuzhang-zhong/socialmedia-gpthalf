@@ -25,7 +25,7 @@ SocialMedia GPTHalf is an open Python CLI and Agent skill built to evaluate soci
 
 Each section stays backed by direct quotes and explicit limits so you can inspect C2PA provenance, Chinese style signals, and reader reception yourself across Xiaohongshu (REDnote), Weibo, Zhihu, X, and Reddit.
 
-[Can a post sound AI-written while its origin remains unknown?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/)
+[Watch the analysis](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#exhibit) · [Run the text-only example](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#start)
 
 [Why is 13 not a percentage?](https://yuzhang-zhong.github.io/socialmedia-gpthalf/#score) The synthetic post accumulates 13 points under local writing rules. Its origin result is insufficient_evidence. Report the passages that triggered the rules and keep that result alongside them. There is no calibrated authorship probability.
 
