@@ -125,17 +125,37 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 <p align="center"><sub>Logo created for SocialMedia GPTHalf with OpenAI ImageGen.</sub></p>
 
 <details>
-<summary>中文速览与常见场景 · Chinese overview</summary>
+<summary>中文速览与常见场景 · Public post provenance, style signals & reader reception Q&A</summary>
 
 ### 拆解帖子AI痕迹与受众反应：C2PA 来源凭证、中文AI套话与读者反感
 
-许多检测工具拿到一篇 **小红书**、**微博** 或 **知乎** 公开帖子就直接给出「87% AI」之类的单一数字，容易把不同性质的线索混为一谈。`SocialMedia GPTHalf` 提供开源 Python CLI 与 Agent Skill，坚持 **不瞎编AI率**，帮助你 **避免误伤** 行文工整的人类创作者，把 **帖子AI痕迹与受众反应** 拆成三个独立维度：
+许多检测工具拿到一篇小红书、微博、知乎、X 或 Reddit 公开帖，就直接给出「87% AI」之类的单一数字，容易把不同性质的线索混为一谈。`SocialMedia GPTHalf` 提供开源 Python CLI 与 Agent Skill，坚持不瞎编AI率、不打分、不给百分比，帮助你避免误伤行文工整的人类创作者，把帖子AI痕迹与受众反应拆分为三个独立维度：
 
-- **来源证据（C2PA 内容凭证）**：核查图片与媒体是否附带可验证的 **C2PA** 元数据；缺失凭证只记为 `insufficient_evidence`，绝不反推为人工或 AI 创作。
-- **写作模式（中文AI套话规则扫描）**：通过透明的本地规则标出排比模板、总结腔等 **中文AI套话** 信号，输出规则命中计数而非伪造校准概率。
-- **受众视角（读者反感风险评估）**：附带原文引据对比支持者、中立者与怀疑者三类视角的观感与 **读者反感** 风险，不把读者情绪当成来源铁证。
+- **来源证据（C2PA 内容凭证）**：核查图片与媒体是否附带可验证的 C2PA 元数据；缺失凭证只记为 `insufficient_evidence`（证据不足），绝不反推为人工或 AI 创作。
+- **写作模式（中文AI套话规则扫描）**：通过透明的本地文本检查标出排比模板、总结腔等中文AI套话与简体中文起草俗套信号，输出原始规则计数而非伪造校准概率。
+- **受众视角（读者反感风险评估）**：附带原文引据对比支持者、中立读者与怀疑者三种反应的观感与读者反感风险，不把读者情绪当成来源铁证。
 
-In English: run the standalone Python CLI (`scripts/social_ai_check.py`) to inspect C2PA Content Credentials, transparent Chinese style signals, and multi-perspective reader reception without fake AI-percentage scores.
+### 常见场景与问答（中文 Q&A）
+
+- **为什么拒绝单一标题式分数，不给百分之八十七这种人工智能百分比标签？**
+  当其他检测器给这篇知乎打了很高的人工智能比例，或者我不想要百分之八十七这种标签时，本工具对公开微博与社媒审查明确拒绝单一标题式分数，不要把异质线索合成一个总分（别给我一个百分比）。面对这条小红书、微博或知乎内容，系统支持分开看内容凭证、写作套话和读者反应，在本地把凭证、文风和观感拆开（把出处、文风与读者观感拆开），把出处证据、文风痕迹与接收反应分三次独立读出而不要合并，怎样更诚实地分开报出处、文风和反应一目了然。
+- **微博文案很像模板、套话很多，可找不到来源元数据，或者来源证据不足说明是人写的吗？**
+  如果一条微博文案很像模板（微博文案像套话，但来源元数据仍然没有，可我找不到来源元数据），这两件事该分开写清楚（把套话和出处分开）：即使风格信号很强，来源结论仍然只是证据不足。反过来，当 Reddit 出处的来源证据不足（缺元数据），是不是就说明这篇Reddit是人写的，还是其实我们不知道？答案是我们不知道：没有元数据既不能证明人写，也不能证明机器生成。若想找离线办法检查小红书图片（小红书图）的内容凭证有无可核验签名，本地检查小红书图文或检查 X 图片的内容凭证（并与简体中文套话信号做对照）时，都会写清楚并说明证据到底缺了什么，并把方法限制与证据边界并写明。
+- **知乎回答或微博触发套话规则时，每条规则旁边都能看到原句吗？计数会换算成概率吗？**
+  都能看到。无论排查这篇知乎是否使用常见中文起草模板（知乎模板腔、模板句），还是我想核对为什么这条微博被标出来，报告都会逐条引用（引用原句标明每条规则），在每条写作规则旁边贴出触发的原句（把知乎回答里触发套话规则的原句标出来，让每条触发的规则旁边都能看到原句）。如果这段文案套话很多，报告会交代哪些句子只算风格信号、不能当成作者身份的证明；输出的规则计数不是人工智能百分比，绝不能报成人工智能百分比分数，也绝不换算成概率。
+- **知乎回答如何分成三段？支持、中立和怀疑的人看同一条帖子谁更容易反感？**
+  检查知乎回答时，报告将写作信号、出处与读者反应分成三段。在受众一栏中，支持、中立和怀疑的人看这条X帖或 Reddit 帖时，会依据具体段落分析谁更容易反感以及判断依据是什么（通常怀疑读者的反感风险更高）。报告同时声明：读者反应只是推断的人设，不是真实问卷调查；外部图片检查默认关闭，且报告绝不可用于处罚、招聘或封禁。
+
+### Common scenarios & Q&A (English)
+
+- **How do I run a public post check without percentages or an eighty-seven percent AI label?**
+  When another detector gave a Zhihu post or answer a huge AI percent score such as an eighty-seven percent ("87% AI") label, `SocialMedia GPTHalf` (`scripts/social_ai_check.py`) refuses a single headline score or uncalibrated percentages. Instead, you can run a local check to split three distinct evidence types into three separate readouts so you never merge them: C2PA Content Credentials (origin metadata), Simplified-Chinese drafting patterns, and simulated reader reactions.
+- **What if a Weibo caption looks templated while origin metadata is still missing?**
+  When you compare a Weibo caption versus origin metadata, or check X post Content Credentials versus Simplified-Chinese drafting and show clear limits, a caption that looks or sounds templated and uses a lot of stock Chinese transitions and phrases still cannot substitute for missing Content Credentials. Keep those two findings separate: report the low-confidence origin result right beside strong style signals. Likewise, when a Reddit post has a provenance gap (`insufficient_evidence`), missing metadata or insufficient origin evidence does not mean or prove a human wrote the caption or post, and it cannot prove a model wrote it either.
+- **Can I quote the exact lines behind each style signal on a Weibo cliche scan or Zhihu answer?**
+  Yes. Whether you run a Weibo cliche scan, check Chinese template phrasing in captions, or inspect a Zhihu answer for familiar Chinese drafting templates and cliches, the report will quote and show the direct quoted lines next to every triggered writing-pattern rule. Reading the quotes behind each style signal shows which lines match Chinese drafting cliches, while style signals are kept separate from provenance and reactions. A raw rule count must never be called percent AI, and external image checks stay off by default unless explicitly authorized per image.
+- **How do supporter, neutral reader, and skeptic personas work on a Reddit thread or X post?**
+  Comparing how a supporter, neutral reader, and skeptic react to one public Reddit thread or X post shows where reader aversion risk rises and why, while labeling every persona readout as speculative inference rather than real survey data. Never use these reports for punishment, academic sanctions, or automated bans.
 
 ```bash
 gh skill install yuzhang-zhong/socialmedia-gpthalf socialmedia-gpthalf
