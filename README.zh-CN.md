@@ -81,7 +81,14 @@ git clone https://github.com/yuzhang-zhong/socialmedia-gpthalf.git \
   .agents/skills/socialmedia-gpthalf
 ```
 
-在克隆目录装好依赖、重载宿主的 Skills，然后直接提问：
+也可以用 GitHub CLI 或跨 Agent 的 Skills CLI 安装：
+
+```bash
+gh skill install yuzhang-zhong/socialmedia-gpthalf socialmedia-gpthalf
+npx skills add https://github.com/yuzhang-zhong/socialmedia-gpthalf --skill socialmedia-gpthalf
+```
+
+在 Skill 目录装好依赖、重载宿主的 Skills，然后直接提问：
 
 ```text
 使用 $socialmedia-gpthalf 分析这篇公开社交帖子。
@@ -130,6 +137,26 @@ python -m unittest discover -s scripts/tests
 本项目采用 MIT License，详见 [LICENSE](LICENSE)。
 
 <p align="center"><sub>SocialMedia GPTHalf 标志使用 OpenAI ImageGen 制作。</sub></p>
+
+## 常见问题
+
+**它会告诉我一篇帖子有百分之几是 AI 写的吗？**
+不会。写作模式检查给出的是原始规则点数（自带样本是 13 分），不是百分比，也不是校准过的概率。来源证据和读者反应单独成段，从不合并成一个分数。
+
+**C2PA 能说明什么？帖子没有 C2PA 又怎样？**
+C2PA 内容凭证是附在图片等媒体上、可以验证的来源元数据。单张图片的凭证不能外推到配文或整篇帖子；元数据缺失或被抹除时只记为 `insufficient_evidence`（证据不足），既不能证明是人写的，也不能证明是 AI 写的。
+
+**能看到是哪几句触发了写作模式规则吗？**
+能。报告会引用触发每条规则的原文段落，你可以自己判断这些简体中文套话句式。人工写作、固定模板和翻译同样可能触发这些规则。
+
+**读者反应是怎么来的？**
+支持者、中立读者和怀疑者三种人设各给出一个反感风险，并附上引文理由。它们是推测出来的，不是真实问卷数据。人设由宿主 Agent 起草，离线 CLI 只负责校验并合并提供的读者反应 JSON 文件。
+
+**它会上传图片或爬取网页吗？**
+独立 CLI 只读结构化 JSON 案例文件，不会爬取网页。外部图片分析默认关闭，必须逐张获得授权才会启用；自带的纯文本样本也不需要 API key。
+
+**报告能用来处理账号吗？**
+不能。本项目不做账号监控、批量扫贴或执法裁定，禁止把报告用于处罚、招聘、司法认定、学业处分或自动封禁。
 
 ## 相关项目
 
