@@ -1,0 +1,45 @@
+{
+  "name": "socialmedia-gpthalf",
+  "version": "1.0.0",
+  "description": "Analyze public social media posts by separating verifiable C2PA origin metadata, Simplified-Chinese AI writing clichés, and 3-stance reader reactions without fake percentage scores.",
+  "author": {
+    "name": "Yuzhang Zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "homepage": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+  "repository": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+  "license": "MIT",
+  "keywords": [
+    "codex-plugin",
+    "social-media",
+    "c2pa",
+    "ai-detection",
+    "content-review",
+    "chinese"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SocialMedia GPTHalf",
+    "shortDescription": "Review a public post for AI provenance, AI-style writing and reader reception",
+    "longDescription": "Look at a public Xiaohongshu, Weibo, Zhihu, X or Reddit post and keep three questions apart: whether the media carries verifiable C2PA provenance, which Simplified-Chinese AI drafting patterns appear (quoted, with uncalibrated counts and no fake percentage), and how supporter, neutral and skeptical readers might react. Runs offline by default; an image detector call to Hive happens only when you opt in with your own key.",
+    "developerName": "Yuzhang Zhong",
+    "category": "Research",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $socialmedia-gpthalf to analyze this public social media post for AI-origin evidence and likely human reader reactions."
+    ],
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [
+      "./demo/devpost/slides/slide-03.png"
+    ],
+    "websiteURL": "https://github.com/yuzhang-zhong/socialmedia-gpthalf",
+    "privacyPolicyURL": "https://github.com/yuzhang-zhong/socialmedia-gpthalf/blob/main/SECURITY.md",
+    "termsOfServiceURL": "https://github.com/yuzhang-zhong/socialmedia-gpthalf/blob/main/LICENSE"
+  }
+}
